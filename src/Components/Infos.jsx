@@ -9,7 +9,7 @@ export default function Infos({ Hori }) {
       </a>
 
       <a
-        href="https://drive.google.com/file/d/1YqRCh5L1D5KqgZezcWOn5taIrMNZN9dz/view?usp=sharing" target="_blank" rel="noopener noreferrer"
+        href="https://drive.google.com/file/d/1pR8ntiPc4aedUi0MIIj-U564ScYRfJ2j/view?usp=sharing" target="_blank" rel="noopener noreferrer"
         className="flex h-[2.87769rem] w-[12.125rem] items-center justify-center rounded-[2.24819rem] border border-[#F6A8A8] bg-transparent font-semibold text-white"
         >
         Download CV
